@@ -1,4 +1,7 @@
-fn main() {
-    // Entry point placeholder. Wire up CLI/runtime in follow-up work.
-    println!("joa-game: not implemented yet");
+use anyhow::Result;
+use joa_app::App;
+
+fn main() -> Result<()> {
+    let app = App::new();
+    app.run()
 }
