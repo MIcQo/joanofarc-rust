@@ -1,0 +1,18 @@
+# Rust
+/target/
+**/*.rs.bk
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local game data / extracted assets (do not commit)
+/game-data/
+/assets-original/
+/cache/
+
+# Local logs and captures
+*.log
+/captures/

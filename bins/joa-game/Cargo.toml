@@ -1,0 +1,16 @@
+[package]
+name = "joa-game"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+description = "Game executable entry point"
+
+[dependencies]
+joa-app.workspace = true
+anyhow.workspace = true
+
+[lints]
+workspace = true

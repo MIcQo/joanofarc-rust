@@ -1,0 +1,19 @@
+[package]
+name = "joa-import"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+description = "Media converter/verifier tooling"
+
+[dependencies]
+joa-resources.workspace = true
+joa-format.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+log.workspace = true
+
+[lints]
+workspace = true

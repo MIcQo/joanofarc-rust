@@ -1,0 +1,64 @@
+[workspace]
+members = [
+    "crates/*",
+    "bins/*",
+]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "UNLICENSED"
+repository = "https://github.com/MIcQo/joanofarc-rust"
+rust-version = "1.85"
+publish = false
+
+[workspace.dependencies]
+# Internal crates
+joa-core = { path = "crates/joa-core" }
+joa-format = { path = "crates/joa-format" }
+joa-savecompat = { path = "crates/joa-savecompat" }
+joa-resources = { path = "crates/joa-resources" }
+joa-platform = { path = "crates/joa-platform" }
+joa-entities = { path = "crates/joa-entities" }
+joa-animation = { path = "crates/joa-animation" }
+joa-world = { path = "crates/joa-world" }
+joa-physics = { path = "crates/joa-physics" }
+joa-ai = { path = "crates/joa-ai" }
+joa-gameplay = { path = "crates/joa-gameplay" }
+joa-sim = { path = "crates/joa-sim" }
+joa-input = { path = "crates/joa-input" }
+joa-audio = { path = "crates/joa-audio" }
+joa-render = { path = "crates/joa-render" }
+joa-ui = { path = "crates/joa-ui" }
+joa-app = { path = "crates/joa-app" }
+
+# External dependencies (add as needed)
+anyhow = "1"
+bitflags = "2"
+bytemuck = { version = "1", features = ["derive"] }
+clap = { version = "4", features = ["derive"] }
+encoding_rs = "0.8"
+log = "0.4"
+thiserror = "2"
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+nursery = { level = "warn", priority = -1 }
+# Allow during early scaffolding; tighten as code matures.
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+module_name_repetitions = "allow"
+must_use_candidate = "allow"
+
+[profile.dev]
+# Keep dev builds usable for content-heavy workloads later.
+opt-level = 1
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

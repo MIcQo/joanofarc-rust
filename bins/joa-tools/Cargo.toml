@@ -1,0 +1,22 @@
+[package]
+name = "joa-tools"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+description = "Format dumps, save diff/parity tools, headless replay runner"
+
+[dependencies]
+joa-core.workspace = true
+joa-format.workspace = true
+joa-savecompat.workspace = true
+joa-sim.workspace = true
+joa-resources.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+log.workspace = true
+
+[lints]
+workspace = true

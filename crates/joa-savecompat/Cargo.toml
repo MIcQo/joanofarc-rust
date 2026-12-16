@@ -1,0 +1,17 @@
+[package]
+name = "joa-savecompat"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+description = "Save/config compatibility snapshot DTOs"
+
+[dependencies]
+joa-format.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true
+

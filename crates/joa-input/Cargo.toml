@@ -1,0 +1,17 @@
+[package]
+name = "joa-input"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+description = "Input bindings, actions, camera/RTS input state"
+
+[dependencies]
+joa-core.workspace = true
+joa-resources.workspace = true
+
+[lints]
+workspace = true
+

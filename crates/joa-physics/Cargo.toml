@@ -1,0 +1,19 @@
+[package]
+name = "joa-physics"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+description = "Movement integration, ballistics, knockback"
+
+[dependencies]
+joa-core.workspace = true
+joa-resources.workspace = true
+joa-entities.workspace = true
+joa-world.workspace = true
+
+[lints]
+workspace = true
+
