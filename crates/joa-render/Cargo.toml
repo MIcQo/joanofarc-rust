@@ -9,7 +9,6 @@ publish.workspace = true
 description = "Render device abstraction and draw-data consumption"
 
 [dependencies]
-joa-core.workspace = true
 
 [lints]
 workspace = true

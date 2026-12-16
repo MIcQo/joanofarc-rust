@@ -9,7 +9,6 @@ publish.workspace = true
 description = "Format dumps, save diff/parity tools, headless replay runner"
 
 [dependencies]
-joa-core.workspace = true
 
 [lints]
 workspace = true

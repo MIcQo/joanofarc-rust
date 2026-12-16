@@ -9,7 +9,6 @@ publish.workspace = true
 description = "World loading, terrain, navmesh, collision, weather"
 
 [dependencies]
-joa-core.workspace = true
 
 [lints]
 workspace = true

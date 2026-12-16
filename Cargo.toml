@@ -14,33 +14,12 @@ rust-version = "1.85"
 publish = false
 
 [workspace.dependencies]
-# Internal crates
-joa-core = { path = "crates/joa-core" }
-joa-format = { path = "crates/joa-format" }
-joa-savecompat = { path = "crates/joa-savecompat" }
-joa-resources = { path = "crates/joa-resources" }
-joa-platform = { path = "crates/joa-platform" }
-joa-entities = { path = "crates/joa-entities" }
-joa-animation = { path = "crates/joa-animation" }
-joa-world = { path = "crates/joa-world" }
-joa-physics = { path = "crates/joa-physics" }
-joa-ai = { path = "crates/joa-ai" }
-joa-gameplay = { path = "crates/joa-gameplay" }
-joa-sim = { path = "crates/joa-sim" }
-joa-input = { path = "crates/joa-input" }
-joa-audio = { path = "crates/joa-audio" }
-joa-render = { path = "crates/joa-render" }
-joa-ui = { path = "crates/joa-ui" }
+# Internal crates (add to member manifests as they are used)
 joa-app = { path = "crates/joa-app" }
+joa-core = { path = "crates/joa-core" }
 
 # External dependencies (add as needed)
 anyhow = "1"
-bitflags = "2"
-bytemuck = { version = "1", features = ["derive"] }
-clap = { version = "4", features = ["derive"] }
-encoding_rs = "0.8"
-log = "0.4"
-thiserror = "2"
 
 [workspace.lints.rust]
 unsafe_code = "deny"

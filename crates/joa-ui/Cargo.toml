@@ -9,7 +9,6 @@ publish.workspace = true
 description = "UI framework, HUD, screens, minimap"
 
 [dependencies]
-joa-core.workspace = true
 
 [lints]
 workspace = true
