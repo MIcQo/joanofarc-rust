@@ -33,6 +33,16 @@ cargo clippy --workspace --all-targets -- -D warnings
 cargo test --workspace --all-targets
 ```
 
+Or via the Makefile:
+
+```sh
+make check         # fmt-check + clippy + test (same as CI)
+make fmt           # auto-format
+make install-hooks # enable .githooks/pre-commit
+```
+
+The pre-commit hook runs the same checks as CI (`fmt` check, `clippy`, `test`). You can bypass it in exceptional cases with `git commit --no-verify`.
+
 Run binaries (as implemented):
 
 ```sh
