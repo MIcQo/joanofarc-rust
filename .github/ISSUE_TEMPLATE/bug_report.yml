@@ -1,0 +1,79 @@
+name: Bug report
+description: Report a problem in the reimplementation
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please do not attach original game assets or proprietary game data.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: What did you expect to happen, and what happened instead?
+      placeholder: Expected ... but got ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: Provide the smallest steps needed to reproduce the issue.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: subsystem
+    attributes:
+      label: Subsystem
+      description: Which area is affected? (helps labeling/triage)
+      options:
+        - core
+        - format
+        - savecompat
+        - resources
+        - platform
+        - entities
+        - animation
+        - world
+        - physics
+        - ai
+        - gameplay
+        - sim
+        - input
+        - audio
+        - render
+        - ui
+        - app
+        - tools/bins
+        - ci/workspace
+        - not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Rust version (`rustc -V`), and any relevant hardware/driver info.
+      placeholder: |
+        OS:
+        Rust:
+        GPU/driver (if render issue):
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / screenshots
+      description: Paste relevant logs or screenshots. Do not include proprietary game data.
+      render: text
+    validations:
+      required: false

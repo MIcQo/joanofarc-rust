@@ -1,0 +1,69 @@
+name: Feature request
+description: Propose an improvement or implementation task
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Propose a change for this reimplementation project. Do not request or share original game assets/data.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / goal
+      description: What do you want to improve or implement, and why?
+      placeholder: I want to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach
+      description: How should this be implemented? Include crate/module boundaries if relevant.
+      placeholder: |
+        - Crate(s):
+        - Approach:
+        - Notes:
+    validations:
+      required: false
+
+  - type: dropdown
+    id: subsystem
+    attributes:
+      label: Subsystem
+      options:
+        - core
+        - format
+        - savecompat
+        - resources
+        - platform
+        - entities
+        - animation
+        - world
+        - physics
+        - ai
+        - gameplay
+        - sim
+        - input
+        - audio
+        - render
+        - ui
+        - app
+        - tools/bins
+        - ci/workspace
+        - docs
+        - not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: What would make this done?
+      placeholder: |
+        - [ ]
+        - [ ]
+    validations:
+      required: false
