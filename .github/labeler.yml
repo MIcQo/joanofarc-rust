@@ -1,0 +1,125 @@
+# Labels applied to PRs based on changed paths.
+# Keep in sync with crate/bin layout in Cargo.toml.
+
+core:
+  - changed-files:
+      - any-glob-to-any-file:
+          - crates/joa-core/**
+
+format:
+  - changed-files:
+      - any-glob-to-any-file:
+          - crates/joa-format/**
+
+savecompat:
+  - changed-files:
+      - any-glob-to-any-file:
+          - crates/joa-savecompat/**
+
+resources:
+  - changed-files:
+      - any-glob-to-any-file:
+          - crates/joa-resources/**
+
+platform:
+  - changed-files:
+      - any-glob-to-any-file:
+          - crates/joa-platform/**
+
+entities:
+  - changed-files:
+      - any-glob-to-any-file:
+          - crates/joa-entities/**
+
+animation:
+  - changed-files:
+      - any-glob-to-any-file:
+          - crates/joa-animation/**
+
+world:
+  - changed-files:
+      - any-glob-to-any-file:
+          - crates/joa-world/**
+
+physics:
+  - changed-files:
+      - any-glob-to-any-file:
+          - crates/joa-physics/**
+
+ai:
+  - changed-files:
+      - any-glob-to-any-file:
+          - crates/joa-ai/**
+
+gameplay:
+  - changed-files:
+      - any-glob-to-any-file:
+          - crates/joa-gameplay/**
+
+sim:
+  - changed-files:
+      - any-glob-to-any-file:
+          - crates/joa-sim/**
+
+input:
+  - changed-files:
+      - any-glob-to-any-file:
+          - crates/joa-input/**
+
+audio:
+  - changed-files:
+      - any-glob-to-any-file:
+          - crates/joa-audio/**
+
+render:
+  - changed-files:
+      - any-glob-to-any-file:
+          - crates/joa-render/**
+
+ui:
+  - changed-files:
+      - any-glob-to-any-file:
+          - crates/joa-ui/**
+
+app:
+  - changed-files:
+      - any-glob-to-any-file:
+          - crates/joa-app/**
+
+bins:
+  - changed-files:
+      - any-glob-to-any-file:
+          - bins/**
+
+tools:
+  - changed-files:
+      - any-glob-to-any-file:
+          - bins/joa-tools/**
+          - bins/joa-import/**
+
+docs:
+  - changed-files:
+      - any-glob-to-any-file:
+          - README.md
+          - "**/*.md"
+
+ci:
+  - changed-files:
+      - any-glob-to-any-file:
+          - .github/workflows/**
+          - .github/labeler.yml
+
+workspace:
+  - changed-files:
+      - any-glob-to-any-file:
+          - Cargo.toml
+          - Cargo.lock
+          - rust-toolchain*
+          - .gitignore
+
+tests:
+  - changed-files:
+      - any-glob-to-any-file:
+          - tests/**
+          - crates/**/tests/**
+          - "**/*_test.rs"
