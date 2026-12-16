@@ -9,8 +9,6 @@ publish.workspace = true
 description = "Input bindings, actions, camera/RTS input state"
 
 [dependencies]
-joa-core.workspace = true
-joa-resources.workspace = true
 
 [lints]
 workspace = true

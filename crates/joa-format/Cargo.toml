@@ -9,8 +9,6 @@ publish.workspace = true
 description = "Byte-exact format codecs"
 
 [dependencies]
-encoding_rs.workspace = true
-thiserror.workspace = true
 
 [lints]
 workspace = true

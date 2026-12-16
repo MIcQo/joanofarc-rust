@@ -10,8 +10,6 @@ description = "UI framework, HUD, screens, minimap"
 
 [dependencies]
 joa-core.workspace = true
-joa-resources.workspace = true
-joa-render.workspace = true
 
 [lints]
 workspace = true

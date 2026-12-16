@@ -9,7 +9,6 @@ publish.workspace = true
 description = "AI dispatch, task handlers, order queue"
 
 [dependencies]
-joa-core.workspace = true
 
 [lints]
 workspace = true

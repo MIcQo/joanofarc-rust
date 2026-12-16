@@ -23,8 +23,7 @@ impl App {
     /// # Errors
     ///
     /// Returns an error if startup or the runtime loop fails.
-    pub fn run(self) -> Result<()> {
-        let _ = self;
+    pub const fn run(self) -> Result<()> {
         // TODO: initialize platform, load resources, create the sim host, and run the main loop.
         Ok(())
     }

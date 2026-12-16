@@ -9,9 +9,6 @@ publish.workspace = true
 description = "Animation sampling, blending, skin palettes"
 
 [dependencies]
-joa-core.workspace = true
-joa-resources.workspace = true
-joa-entities.workspace = true
 
 [lints]
 workspace = true

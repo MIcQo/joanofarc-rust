@@ -9,10 +9,6 @@ publish.workspace = true
 description = "Audio directors and decoding"
 
 [dependencies]
-joa-core.workspace = true
-joa-resources.workspace = true
-joa-platform.workspace = true
-thiserror.workspace = true
 
 [lints]
 workspace = true

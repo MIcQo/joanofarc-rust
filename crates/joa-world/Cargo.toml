@@ -10,9 +10,6 @@ description = "World loading, terrain, navmesh, collision, weather"
 
 [dependencies]
 joa-core.workspace = true
-joa-resources.workspace = true
-joa-entities.workspace = true
-thiserror.workspace = true
 
 [lints]
 workspace = true

@@ -9,16 +9,7 @@ publish.workspace = true
 description = "Runtime shell: main loop, mode FSM, frame pacing"
 
 [dependencies]
-joa-core.workspace = true
-joa-sim.workspace = true
-joa-input.workspace = true
-joa-audio.workspace = true
-joa-render.workspace = true
-joa-ui.workspace = true
-joa-platform.workspace = true
-joa-resources.workspace = true
 anyhow.workspace = true
-log.workspace = true
 
 [lints]
 workspace = true

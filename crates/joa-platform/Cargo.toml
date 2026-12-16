@@ -9,8 +9,6 @@ publish.workspace = true
 description = "Platform boundary: window, GPU, audio device, clock"
 
 [dependencies]
-joa-core.workspace = true
-thiserror.workspace = true
 
 [lints.rust]
 unsafe_code = "allow"

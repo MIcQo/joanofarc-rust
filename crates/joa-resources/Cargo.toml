@@ -9,10 +9,6 @@ publish.workspace = true
 description = "Resource VFS, media cache, typed asset banks"
 
 [dependencies]
-joa-core.workspace = true
-joa-format.workspace = true
-encoding_rs.workspace = true
-thiserror.workspace = true
 
 [lints]
 workspace = true

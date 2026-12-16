@@ -9,8 +9,6 @@ publish.workspace = true
 description = "Save/config compatibility snapshot DTOs"
 
 [dependencies]
-joa-format.workspace = true
-thiserror.workspace = true
 
 [lints]
 workspace = true

@@ -9,9 +9,6 @@ publish.workspace = true
 description = "Entity storage, typed handles, state tables"
 
 [dependencies]
-joa-core.workspace = true
-joa-resources.workspace = true
-thiserror.workspace = true
 
 [lints]
 workspace = true

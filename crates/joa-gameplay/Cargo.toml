@@ -9,15 +9,6 @@ publish.workspace = true
 description = "Combat, economy, triggers, structures, script VM"
 
 [dependencies]
-joa-core.workspace = true
-joa-format.workspace = true
-joa-resources.workspace = true
-joa-entities.workspace = true
-joa-world.workspace = true
-joa-physics.workspace = true
-joa-animation.workspace = true
-joa-ai.workspace = true
-thiserror.workspace = true
 
 [lints]
 workspace = true
